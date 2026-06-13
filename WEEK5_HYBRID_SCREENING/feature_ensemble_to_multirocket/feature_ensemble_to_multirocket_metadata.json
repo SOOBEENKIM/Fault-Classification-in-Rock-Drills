@@ -1,0 +1,11 @@
+{
+  "feature_path": "/workspace/fault_classification_rock_drills/WEEK4/no_fft_66/df/full_no_fft_all_features_labeled.csv",
+  "second_stage_model": "/workspace/fault_classification_rock_drills/WEEK5_ROCKET/multirocket500_raw_residual_loio",
+  "first_stage_models": [
+    "LinearSVM",
+    "RandomForest",
+    "LightGBM"
+  ],
+  "decision_rule": "if all first-stage models agree, accept feature ensemble prediction; otherwise use MultiRocket prediction",
+  "lightgbm_version": "4.6.0"
+}

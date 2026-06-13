@@ -1,0 +1,5 @@
+split,model,accuracy,macro_f1
+validation,xvector_only,0.9589534032690901,0.9579667723527462
+validation,pairwise_expert_logistic_top2_alpha_0.95,0.9589534032690901,0.9579800767909102
+test,xvector_only,0.9965452261306532,0.9965865436424376
+test,pairwise_expert_logistic_top2_alpha_0.95,0.9965452261306532,0.9965865436424376

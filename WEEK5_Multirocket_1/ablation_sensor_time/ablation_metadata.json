@@ -1,0 +1,86 @@
+{
+  "run_dir": "/workspace/fault_classification_rock_drills/WEEK5_Multirocket_1",
+  "dataset_path": "/workspace/fault_classification_rock_drills/WEEK5_DNN/inception_residual_loio/dataset_raw_residual_len256.npz",
+  "channel_names": [
+    "pin",
+    "pdmp",
+    "po",
+    "pin_res",
+    "pdmp_res",
+    "po_res"
+  ],
+  "masking_rule": "Set selected fold-standardized values to zero, which equals the training mean.",
+  "baseline_mean_macro_f1": 0.9723480259113891,
+  "top_ablation_drops": [
+    {
+      "ablation": "mask_pin_raw+normal_diff",
+      "kind": "sensor",
+      "description": "mask pin raw+normal diff",
+      "mean_macro_f1": 0.015112966365630292,
+      "mean_macro_f1_drop": 0.9572350595457587
+    },
+    {
+      "ablation": "mask_po_raw+normal_diff",
+      "kind": "sensor",
+      "description": "mask po raw+normal diff",
+      "mean_macro_f1": 0.015408770325719218,
+      "mean_macro_f1_drop": 0.9569392555856698
+    },
+    {
+      "ablation": "mask_time_0_25pct_early",
+      "kind": "time",
+      "description": "Early 0-25%",
+      "mean_macro_f1": 0.018460304475802203,
+      "mean_macro_f1_drop": 0.953887721435587
+    },
+    {
+      "ablation": "mask_all_raw_channels",
+      "kind": "sensor",
+      "description": "mask all raw channels",
+      "mean_macro_f1": 0.02024910019424137,
+      "mean_macro_f1_drop": 0.9520989257171477
+    },
+    {
+      "ablation": "mask_time_50_75pct_decay_all_raw_channels",
+      "kind": "sensor_time",
+      "description": "Decay 50-75%, all_raw_channels",
+      "mean_macro_f1": 0.03835845358082762,
+      "mean_macro_f1_drop": 0.9339895723305615
+    },
+    {
+      "ablation": "mask_time_0_25pct_early_po",
+      "kind": "sensor_time",
+      "description": "Early 0-25%, po",
+      "mean_macro_f1": 0.04444693551963279,
+      "mean_macro_f1_drop": 0.9279010903917563
+    },
+    {
+      "ablation": "mask_time_0_25pct_early_all_raw_channels",
+      "kind": "sensor_time",
+      "description": "Early 0-25%, all_raw_channels",
+      "mean_macro_f1": 0.04920395425511025,
+      "mean_macro_f1_drop": 0.9231440716562789
+    },
+    {
+      "ablation": "mask_time_50_75pct_decay",
+      "kind": "time",
+      "description": "Decay 50-75%",
+      "mean_macro_f1": 0.05065559912640066,
+      "mean_macro_f1_drop": 0.9216924267849885
+    },
+    {
+      "ablation": "mask_time_50_75pct_decay_po",
+      "kind": "sensor_time",
+      "description": "Decay 50-75%, po",
+      "mean_macro_f1": 0.06574499812933214,
+      "mean_macro_f1_drop": 0.9066030277820569
+    },
+    {
+      "ablation": "mask_all_normal_diff_channels",
+      "kind": "sensor",
+      "description": "mask all normal diff channels",
+      "mean_macro_f1": 0.1073510479104591,
+      "mean_macro_f1_drop": 0.86499697800093
+    }
+  ]
+}

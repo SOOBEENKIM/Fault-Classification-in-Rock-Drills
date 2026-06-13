@@ -1,0 +1,9 @@
+{
+  "dataset_path": "/workspace/fault_classification_rock_drills/WEEK5_DNN/inception_residual_loio/dataset_raw_residual_len256.npz",
+  "rocket_dir": "/workspace/fault_classification_rock_drills/WEEK5_Multirocket_1",
+  "dtw_length": 64,
+  "dtw_window": 8,
+  "dtw_channels": [],
+  "features": "Fast check: cross-correlation peak/lag and MSE to fold train C7/C8 templates. DTW disabled because full LOIO DTW was too slow.",
+  "no_leakage_rule": "Templates and SVM are fitted only on train individuals for each LOIO fold."
+}

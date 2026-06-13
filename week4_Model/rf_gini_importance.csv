@@ -1,0 +1,16 @@
+feature,rf_gini_importance,rationale
+fft_13_pin,0.14680629736332948,Selected pin FFT band with high Kruskal H. It represents a compact frequency-domain marker rather than using all FFT bins.
+fft_47_pin,0.11373877280473842,High-frequency pin FFT band highlighted in Week3 as separating steel and hydraulic-path faults.
+std_pdmp,0.09670536558446322,Pump-discharge residual variability. Adds the upstream hydraulic response without adding many redundant sensor statistics.
+mean_po,0.08540728708498596,"Mean ref-subtracted output pressure deviation. Week3 showed strong separation, especially for steel-related waveform changes."
+peak_val_pin,0.08511777104554819,Raw input-pressure peak. A direct pressure amplitude marker with strong Week3 univariate evidence.
+dtw_dist,0.07716478832059247,"Dynamic time warping distance. Kept as a small safety feature for local nonlinear timing differences, although EDA suggested it overlaps with aligned_mse."
+xcorr_peak,0.07637085331821314,Normalized similarity to the no-fault template. It captures shape preservation/deviation while being easier to interpret than raw waveform inputs.
+pdrop_pin,0.06564915696585608,Pressure drop slope in the last stroke segment. It is physically tied to hydraulic pressure decay and was highlighted for C11 charge-low behavior.
+mean_pin,0.057339239276316255,Mean ref-subtracted input pressure deviation. It measures whether the cycle is systematically above or below the normal template.
+cycle_len_ms,0.037860409767125014,"Cycle duration. Week2/3 EDA showed C2 is much shorter and C6 is slightly longer, so this captures impact/stroke timing."
+crest_pin,0.03718512189454465,Crest factor of input-pressure residual. Interpretable shock/spikiness indicator requested as a primary feature type.
+crest_po,0.035356630504281054,Crest factor of output-pressure residual. Captures impact-side spikiness complementary to pin.
+spec_entropy_pin,0.02896248736818321,Spectral entropy of pin residual. Interpretable summary of whether frequency energy is concentrated or dispersed.
+aligned_mse,0.028641503813715757,Template-aligned MSE. Complements xcorr_peak by retaining absolute mismatch magnitude after alignment.
+std_pin,0.027694314888107065,Variability of ref-subtracted input pressure. Useful when the average is small but waveform fluctuation increases.

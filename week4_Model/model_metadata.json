@@ -1,0 +1,45 @@
+{
+  "data_path": "week3_EDA\\features_all.csv",
+  "features": [
+    "cycle_len_ms",
+    "pdrop_pin",
+    "xcorr_peak",
+    "aligned_mse",
+    "dtw_dist",
+    "mean_pin",
+    "mean_po",
+    "std_pin",
+    "std_pdmp",
+    "crest_pin",
+    "crest_po",
+    "peak_val_pin",
+    "fft_13_pin",
+    "fft_47_pin",
+    "spec_entropy_pin"
+  ],
+  "random_state": 42,
+  "n_samples": 34045,
+  "individuals": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "mean_accuracy_loio": 0.7567637599578418,
+  "mean_macro_f1_loio": 0.727586466219823,
+  "oob_score_final_model": 0.9519459538845646
+}

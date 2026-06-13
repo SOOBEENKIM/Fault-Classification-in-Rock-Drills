@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# W&B
+wandb/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Large raw data (too large for GitHub)
+data/
+training/
+validation/
+test/
+fraudTrain.csv
+fraudTest.csv
+samples/
+
+# Large ML artifacts (models + preprocessed arrays)
+*.joblib
+*.npz
+*.pt
+*.pth
+
+# Outputs
+outputs/*
+!outputs/.gitkeep

@@ -1,0 +1,24 @@
+{
+  "purpose": "Run the WEEK4_1 dataframe construction path while fixing the feature set to the original EDA-based compact 15 features.",
+  "no_fft_data": "/workspace/fault_classification_rock_drills/WEEK4/no_fft_66/df/full_no_fft_all_features_labeled.csv",
+  "compact_data": "/workspace/fault_classification_rock_drills/WEEK4/compact_15/df/full_compact_15_features_labeled.csv",
+  "feature_list_source": "/workspace/fault_classification_rock_drills/WEEK4/compact_15/df/compact_15_feature_list.csv",
+  "n_features": 15,
+  "features": [
+    "cycle_len_ms",
+    "pdrop_pin",
+    "xcorr_peak",
+    "aligned_mse",
+    "dtw_dist",
+    "mean_pin",
+    "mean_po",
+    "std_pin",
+    "std_pdmp",
+    "crest_pin",
+    "crest_po",
+    "peak_val_pin",
+    "fft_13_pin",
+    "fft_47_pin",
+    "spec_entropy_pin"
+  ]
+}

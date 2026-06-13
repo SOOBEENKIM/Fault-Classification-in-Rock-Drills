@@ -1,0 +1,25 @@
+{
+  "model": "InceptionTime-lite CNN",
+  "input": "raw pin/pdmp/po + reference residual pin/pdmp/po",
+  "length": 256,
+  "channels": [
+    "pin",
+    "pdmp",
+    "po",
+    "pin_res",
+    "pdmp_res",
+    "po_res"
+  ],
+  "individuals": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "n_samples": 34045,
+  "mean_accuracy_loio": 0.8999854395565066,
+  "mean_macro_f1_loio": 0.8931724056012186,
+  "mean_weighted_f1_loio": 0.8940898836599347,
+  "note": "Finalized from existing fold outputs after training completed."
+}

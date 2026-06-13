@@ -1,0 +1,14 @@
+{
+  "base_model": "/workspace/fault_classification_rock_drills/WEEK5_ROCKET/multirocket500_raw_residual_loio",
+  "feature_path": "/workspace/fault_classification_rock_drills/WEEK4/no_fft_66/df/full_no_fft_all_features_labeled.csv",
+  "rule_candidates": {
+    "2": [
+      "cycle_len_ms"
+    ],
+    "11": [
+      "pdrop_pin"
+    ]
+  },
+  "min_train_precision": 0.995,
+  "min_train_recall": 0.5
+}

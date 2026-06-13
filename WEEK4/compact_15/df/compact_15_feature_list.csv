@@ -1,0 +1,16 @@
+feature
+cycle_len_ms
+pdrop_pin
+xcorr_peak
+aligned_mse
+dtw_dist
+mean_pin
+mean_po
+std_pin
+std_pdmp
+crest_pin
+crest_po
+peak_val_pin
+fft_13_pin
+fft_47_pin
+spec_entropy_pin

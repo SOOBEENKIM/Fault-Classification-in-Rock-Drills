@@ -1,0 +1,8 @@
+{
+  "screen_feature": "cycle_len_ms",
+  "target_class": "C2",
+  "rule": "cycle_len_ms <= threshold -> C2, otherwise keep MultiRocket prediction",
+  "threshold_selection": "train fold only, max recall subject to precision >= 0.995",
+  "base_model": "/workspace/fault_classification_rock_drills/WEEK5_ROCKET/multirocket500_raw_residual_loio",
+  "feature_path": "/workspace/fault_classification_rock_drills/WEEK4/no_fft_66/df/full_no_fft_all_features_labeled.csv"
+}

@@ -1,0 +1,50 @@
+{
+  "selected_features": [
+    {
+      "signal_type": "raw",
+      "sensor": "po",
+      "feature": "crest_factor"
+    },
+    {
+      "signal_type": "raw",
+      "sensor": "po",
+      "feature": "peak_to_peak"
+    },
+    {
+      "signal_type": "raw",
+      "sensor": "po",
+      "feature": "spectral_entropy"
+    },
+    {
+      "signal_type": "raw",
+      "sensor": "pdmp",
+      "feature": "fft_mid_energy_ratio"
+    },
+    {
+      "signal_type": "raw",
+      "sensor": "pdmp",
+      "feature": "fft_low_energy_ratio"
+    },
+    {
+      "signal_type": "raw",
+      "sensor": "pdmp",
+      "feature": "spectral_entropy"
+    },
+    {
+      "signal_type": "raw",
+      "sensor": "pdmp",
+      "feature": "kurtosis"
+    },
+    {
+      "signal_type": "normal_diff",
+      "sensor": "pdmp",
+      "feature": "fft_mid_energy_ratio"
+    },
+    {
+      "signal_type": "normal_diff",
+      "sensor": "pdmp",
+      "feature": "fft_low_energy_ratio"
+    }
+  ],
+  "note": "Postprocess result is approximate because stored MultiRocket predictions are confusion-matrix counts, not sample-id predictions."
+}

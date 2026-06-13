@@ -1,0 +1,16 @@
+feature
+fft_47_pin
+fft_13_pin
+rise_mean_po
+skew_po
+rise_mean_pin
+peak_val_pin
+xcorr_peak
+rise_rms_pdmp
+peak_time_ratio_pdmp
+peak_val_po
+drop_mean_pdmp
+drop_rms_po
+max_po
+xcorr_peak_pin_po
+dtw_dist

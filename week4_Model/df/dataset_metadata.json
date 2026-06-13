@@ -1,0 +1,76 @@
+{
+  "source": "week3_EDA\\features_all.csv",
+  "split_rule": "test = individual 6; train = all other labeled individuals",
+  "feature_set": "compact_15_features",
+  "n_features": 15,
+  "features": [
+    "cycle_len_ms",
+    "pdrop_pin",
+    "xcorr_peak",
+    "aligned_mse",
+    "dtw_dist",
+    "mean_pin",
+    "mean_po",
+    "std_pin",
+    "std_pdmp",
+    "crest_pin",
+    "crest_po",
+    "peak_val_pin",
+    "fft_13_pin",
+    "fft_47_pin",
+    "spec_entropy_pin"
+  ],
+  "columns": [
+    "individual",
+    "label",
+    "cycle_len_ms",
+    "pdrop_pin",
+    "xcorr_peak",
+    "aligned_mse",
+    "dtw_dist",
+    "mean_pin",
+    "mean_po",
+    "std_pin",
+    "std_pdmp",
+    "crest_pin",
+    "crest_po",
+    "peak_val_pin",
+    "fft_13_pin",
+    "fft_47_pin",
+    "spec_entropy_pin"
+  ],
+  "train_shape": [
+    30752,
+    17
+  ],
+  "test_shape": [
+    3293,
+    17
+  ],
+  "full_shape": [
+    34045,
+    17
+  ],
+  "train_individuals": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "test_individuals": [
+    6
+  ],
+  "labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

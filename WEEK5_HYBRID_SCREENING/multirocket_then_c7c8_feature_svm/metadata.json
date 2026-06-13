@@ -1,0 +1,20 @@
+{
+  "base_model": "/workspace/fault_classification_rock_drills/WEEK5_ROCKET/multirocket500_raw_residual_loio",
+  "feature_path": "/workspace/fault_classification_rock_drills/WEEK4/no_fft_66/df/full_no_fft_all_features_labeled.csv",
+  "routing": "Only samples predicted as C7 or C8 by MultiRocket are reclassified by C7/C8 feature SVM.",
+  "feature_modes": {
+    "top_c7_c8": [
+      "crest_po",
+      "ptp_po",
+      "spec_entropy_po",
+      "kurt_pdmp",
+      "spec_entropy_pdmp",
+      "rms_pdmp",
+      "std_pdmp",
+      "fall_slope_pdmp",
+      "peak_val_pdmp",
+      "xcorr_peak_pdmp_pin"
+    ],
+    "all_no_fft": "all feature columns except individual,label"
+  }
+}

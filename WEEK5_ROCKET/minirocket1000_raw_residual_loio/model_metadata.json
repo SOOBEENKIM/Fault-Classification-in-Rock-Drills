@@ -1,0 +1,26 @@
+{
+  "model": "minirocket",
+  "input": "raw pin/pdmp/po + reference residual pin/pdmp/po",
+  "dataset_path": "/workspace/fault_classification_rock_drills/WEEK5_DNN/inception_residual_loio/dataset_raw_residual_len256.npz",
+  "n_samples": 34045,
+  "x_shape": [
+    34045,
+    6,
+    256
+  ],
+  "individuals": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "num_kernels": 1000,
+  "max_dilations_per_kernel": 32,
+  "n_features_per_kernel": null,
+  "mean_accuracy_loio": 0.9155461726630364,
+  "mean_macro_f1_loio": 0.9114951730081492,
+  "mean_weighted_f1_loio": 0.9117652097937059,
+  "aeon_version": "0.11.1",
+  "sklearn_version": "1.5.2"
+}

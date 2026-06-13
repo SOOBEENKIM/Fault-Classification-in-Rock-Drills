@@ -1,0 +1,11 @@
+feature_mode,heldout_individual,n_true_c7_c8,n_routed_pred_c7_c8,rocket_c7_as_c8,rocket_c8_as_c7,hybrid_c7_as_c8,hybrid_c8_as_c7
+top_c7_c8,1,1324,1197,117,2,499,6
+top_c7_c8,2,1436,1437,35,200,255,245
+top_c7_c8,4,1400,1266,1,23,239,224
+top_c7_c8,5,1497,1498,25,36,403,113
+top_c7_c8,6,616,647,43,13,159,83
+all_no_fft,1,1324,1197,117,2,451,7
+all_no_fft,2,1436,1437,35,200,29,407
+all_no_fft,4,1400,1266,1,23,302,5
+all_no_fft,5,1497,1498,25,36,3,664
+all_no_fft,6,616,647,43,13,242,22

@@ -1,0 +1,40 @@
+{
+  "candidate_data_sources": [
+    "/workspace/fault_classification_rock_drills/WEEK4/no_fft_66/df/full_no_fft_all_features_labeled.csv",
+    "/workspace/fault_classification_rock_drills/WEEK4/compact_15/df/full_compact_15_features_labeled.csv"
+  ],
+  "candidate_feature_count": 68,
+  "selected_feature_count": 15,
+  "selection_method": "Kruskal-Wallis H ranking with greedy Spearman correlation filtering",
+  "correlation_threshold": 0.9,
+  "available_fft_candidates": [
+    "fft_13_pin",
+    "fft_47_pin"
+  ],
+  "note": "The original full FFT candidate table is not available in this workspace. This selection uses the 66 no-FFT features plus the two FFT features available from the compact dataframe.",
+  "selected_features": [
+    "fft_47_pin",
+    "fft_13_pin",
+    "rise_mean_po",
+    "skew_po",
+    "rise_mean_pin",
+    "peak_val_pin",
+    "xcorr_peak",
+    "rise_rms_pdmp",
+    "peak_time_ratio_pdmp",
+    "peak_val_po",
+    "drop_mean_pdmp",
+    "drop_rms_po",
+    "max_po",
+    "xcorr_peak_pin_po",
+    "dtw_dist"
+  ],
+  "overlap_with_original_compact_15": [
+    "dtw_dist",
+    "fft_13_pin",
+    "fft_47_pin",
+    "peak_val_pin",
+    "xcorr_peak"
+  ],
+  "n_overlap_with_original_compact_15": 5
+}

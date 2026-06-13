@@ -1,0 +1,12 @@
+{
+  "base_model": "/workspace/fault_classification_rock_drills/WEEK5_ROCKET/multirocket500_raw_residual_loio",
+  "feature_path": "/workspace/fault_classification_rock_drills/WEEK4/no_fft_66/df/full_no_fft_all_features_labeled.csv",
+  "routing": "lowest MultiRocket decision margin samples are sent to feature SVM",
+  "route_fractions": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "feature_svm": "Calibrated Linear SVM on no-FFT handcrafted features"
+}

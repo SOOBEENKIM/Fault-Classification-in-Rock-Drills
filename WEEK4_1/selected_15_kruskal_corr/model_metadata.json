@@ -1,0 +1,53 @@
+{
+  "experiment_name": "selected_15_kruskal_corr",
+  "data_path": "df/full_selected_15_kruskal_corr_labeled.csv",
+  "feature_list_path": "df/selected_15_feature_list.csv",
+  "features": [
+    "fft_47_pin",
+    "fft_13_pin",
+    "rise_mean_po",
+    "skew_po",
+    "rise_mean_pin",
+    "peak_val_pin",
+    "xcorr_peak",
+    "rise_rms_pdmp",
+    "peak_time_ratio_pdmp",
+    "peak_val_po",
+    "drop_mean_pdmp",
+    "drop_rms_po",
+    "max_po",
+    "xcorr_peak_pin_po",
+    "dtw_dist"
+  ],
+  "random_state": 42,
+  "n_estimators": 600,
+  "max_features": "sqrt",
+  "min_samples_leaf": 2,
+  "class_weight": "balanced_subsample",
+  "permutation_repeats": 5,
+  "n_samples": 34045,
+  "individuals": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "mean_accuracy_loio": 0.8313986446728441,
+  "mean_macro_f1_loio": 0.8124395735420761,
+  "oob_score_final_model": 0.9673667205169628,
+  "sklearn_version": "1.6.1"
+}

@@ -1,0 +1,34 @@
+{
+  "model": "multirocket",
+  "input": "raw_residual",
+  "dataset_path": "/workspace/fault_classification_rock_drills/WEEK5_DNN/inception_residual_loio/dataset_raw_residual_len256.npz",
+  "channels": [
+    "pin",
+    "pdmp",
+    "po",
+    "pin_res",
+    "pdmp_res",
+    "po_res"
+  ],
+  "n_samples": 34045,
+  "x_shape": [
+    34045,
+    6,
+    256
+  ],
+  "individuals": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "num_kernels": 500,
+  "max_dilations_per_kernel": 32,
+  "n_features_per_kernel": 4,
+  "mean_accuracy_loio": 0.972847404396342,
+  "mean_macro_f1_loio": 0.9723480259113891,
+  "mean_weighted_f1_loio": 0.9723466077580138,
+  "aeon_version": "0.11.1",
+  "sklearn_version": "1.5.2"
+}

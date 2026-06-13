@@ -1,0 +1,31 @@
+feature,decision,reason,max_abs_spearman_corr_to_selected,most_correlated_selected_feature
+fft_47_pin,selected,highest remaining Kruskal H,0.0,
+fft_13_pin,selected,high Kruskal H and below correlation threshold,0.15158286329121742,fft_47_pin
+rise_mean_po,selected,high Kruskal H and below correlation threshold,0.44893524204244056,fft_13_pin
+mean_po,skipped,correlated with selected feature >= 0.9,0.9813390023498986,rise_mean_po
+drop_mean_po,skipped,correlated with selected feature >= 0.9,0.9925591593286299,rise_mean_po
+skew_po,selected,high Kruskal H and below correlation threshold,0.7225131323789116,rise_mean_po
+mean_pin,skipped,correlated with selected feature >= 0.9,0.9468458123946648,rise_mean_po
+drop_mean_pin,skipped,correlated with selected feature >= 0.9,0.9612369758009747,rise_mean_po
+rise_mean_pin,selected,high Kruskal H and below correlation threshold,0.7226721708748876,rise_mean_po
+peak_val_pin,selected,high Kruskal H and below correlation threshold,0.5480692684709735,fft_13_pin
+xcorr_peak,selected,high Kruskal H and below correlation threshold,0.5089574385609594,fft_47_pin
+rise_rms_pdmp,selected,high Kruskal H and below correlation threshold,0.6033288170949264,xcorr_peak
+rise_std_pdmp,skipped,correlated with selected feature >= 0.9,0.9999722247534992,rise_rms_pdmp
+peak_time_ratio_pdmp,selected,high Kruskal H and below correlation threshold,0.5240691140363961,rise_rms_pdmp
+rms_pdmp,skipped,correlated with selected feature >= 0.9,0.9988338643461739,rise_rms_pdmp
+std_pdmp,skipped,correlated with selected feature >= 0.9,0.9988338909430545,rise_rms_pdmp
+peak_val_po,selected,high Kruskal H and below correlation threshold,0.5933219088782435,rise_mean_po
+drop_mean_pdmp,selected,high Kruskal H and below correlation threshold,0.4795249941809242,rise_rms_pdmp
+rise_mean_pdmp,skipped,correlated with selected feature >= 0.9,0.9916439331006702,drop_mean_pdmp
+ptp_pdmp,skipped,correlated with selected feature >= 0.9,0.9779000741428392,rise_rms_pdmp
+drop_rms_po,selected,high Kruskal H and below correlation threshold,0.771566573710004,xcorr_peak
+drop_std_po,skipped,correlated with selected feature >= 0.9,0.994562454693261,drop_rms_po
+max_po,selected,high Kruskal H and below correlation threshold,0.8432196440342931,drop_rms_po
+rise_std_po,skipped,correlated with selected feature >= 0.9,0.9293196893200841,max_po
+rise_rms_po,skipped,correlated with selected feature >= 0.9,0.9294406479467842,max_po
+rms_po,skipped,correlated with selected feature >= 0.9,0.9305292000398155,drop_rms_po
+std_po,skipped,correlated with selected feature >= 0.9,0.9303652214642922,drop_rms_po
+xcorr_peak_pin_po,selected,high Kruskal H and below correlation threshold,0.4247268807782696,drop_rms_po
+ptp_po,skipped,correlated with selected feature >= 0.9,0.9225799402608876,max_po
+dtw_dist,selected,high Kruskal H and below correlation threshold,0.5125685243883024,fft_47_pin
